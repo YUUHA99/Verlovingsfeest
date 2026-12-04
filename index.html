@@ -1220,8 +1220,9 @@
     });
 
     /* ============================================================
-       4. الموسيقى (YouTube 6iUQbQo7VXk + بديل Web Audio API)
+       4. الموسيقى (YouTube 04uX3W7nQAw + بديل Web Audio API)
        ============================================================ */
+    const MUSIC_VIDEO_ID = '04uX3W7nQAw';
     let ytPlayer = null;
     let ytReady = false;
     let audioCtx = null;
@@ -1305,11 +1306,11 @@
 
     window.onYouTubeIframeAPIReady = function () {
       ytPlayer = new YT.Player('ytPlayer', {
-        videoId: '6iUQbQo7VXk',
+        videoId: MUSIC_VIDEO_ID,
         playerVars: {
           autoplay: 0,
           loop: 1,
-          playlist: '6iUQbQo7VXk',
+          playlist: MUSIC_VIDEO_ID,
           controls: 0,
           modestbranding: 1,
           playsinline: 1
